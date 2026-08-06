@@ -1,0 +1,19 @@
+{
+  "name": "pdf-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paste a public PDF URL, get a structured LLM analysis. Node.js backend, deployable on Vercel.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "nodemon": "^3.1.14"
+  }
+}
